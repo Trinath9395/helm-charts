@@ -1,5 +1,5 @@
 deployment: 
   replicas: 2 
-  imageVersion: latest 
+  imageVersion: nginx:stable-bookworm-perl
 service:
   nodePort: 30007
